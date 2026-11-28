@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72">
+<rect x="0" y="0" width="108" height="108" fill="#D3E3FD"/>
+<mask id="gap" maskUnits="userSpaceOnUse" x="0" y="0" width="108" height="108">
+<rect width="108" height="108" fill="white"/>
+<path d="M27.27 49.58H80.73" stroke="black" stroke-width="5.47" stroke-linecap="round"/>
+</mask>
+<path d="M54 35.27L59.45 48.47L73.69 49.58L62.82 58.84L66.17 72.73L54 65.25L41.83 72.73L45.18 58.84L34.31 49.58L48.55 48.47Z" fill="#A6790A" stroke="#A6790A" stroke-width="2.32" stroke-linejoin="round" mask="url(#gap)"/>
+<path d="M27.27 49.58H80.73" stroke="#0B57D0" stroke-width="2.82" stroke-linecap="round"/>
+<rect x="25.2" y="42.54" width="4.14" height="14.08" rx="1.66" fill="#0B57D0"/>
+<rect x="78.66" y="42.54" width="4.14" height="14.08" rx="1.66" fill="#0B57D0"/>
+</svg>
