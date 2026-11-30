@@ -98,3 +98,335 @@ footer {
   color: var(--muted);
   font-size: 0.9375rem;
 }
+
+/* The landing page (index.html). Everything below is scoped to body.landing
+   or to classes only it uses, so the privacy page looks as it did. Colours
+   are the app's: primaryContainer behind the mark and the screenshots, as
+   on the store listing, onPrimaryContainer for headings, the star's gold. */
+
+.landing {
+  --ink: #001d35;
+  --container: #d3e3fd;
+  --card: #ffffff;
+  --on-primary: #ffffff;
+  --gold: #a6790a;
+  --band: #001d35;
+  --band-text: #d3e3fd;
+  --band-link: #a8c7fa;
+  --band-gold: #f2c14e;
+  --shadow: rgb(0 29 53 / 0.14);
+}
+
+@media (prefers-color-scheme: dark) {
+  .landing {
+    --ink: #d3e3fd;
+    --container: #10294a;
+    --card: #1b1e24;
+    --on-primary: #062e6f;
+    --gold: #e9b949;
+    --band: #0a1d33;
+    --shadow: rgb(0 0 0 / 0.4);
+  }
+}
+
+.landing main {
+  max-width: none;
+  padding: 0;
+}
+
+.wrap {
+  max-width: 68rem;
+  margin: 0 auto;
+  padding-left: max(5vw, 1rem, env(safe-area-inset-left, 0px));
+  padding-right: max(5vw, 1rem, env(safe-area-inset-right, 0px));
+}
+
+.shot {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 1.5rem;
+  border: 1px solid var(--shadow);
+  box-shadow:
+    0 2px 4px var(--shadow),
+    0 10px 28px var(--shadow);
+}
+
+/* Hero */
+
+.hero {
+  background: var(--container);
+  color: var(--ink);
+}
+
+.hero .wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: clamp(2rem, 6vw, 5rem);
+  align-items: center;
+  padding-block: clamp(2.5rem, 6vw, 4.5rem);
+}
+
+.hero .icon {
+  width: 88px;
+  height: 88px;
+  margin-bottom: 1.25rem;
+}
+
+.hero h1 {
+  font-size: clamp(2.75rem, 6vw, 3.75rem);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.25rem;
+}
+
+.hero .lead {
+  color: var(--ink);
+  font-size: clamp(1.375rem, 2.6vw, 1.75rem);
+  font-weight: 600;
+  line-height: 1.25;
+  margin: 0 0 1rem;
+}
+
+.hero p {
+  max-width: 32rem;
+}
+
+.hero .shot {
+  width: clamp(15rem, 26vw, 18.5rem);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.5rem;
+  margin-top: 1.75rem;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.8rem 1.6rem;
+  border-radius: 999px;
+  background: var(--primary);
+  color: var(--on-primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.button:hover,
+.button:focus-visible {
+  box-shadow: 0 2px 8px var(--shadow);
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+}
+
+.status svg {
+  width: 1.25rem;
+  height: 1.25rem;
+  fill: var(--gold);
+  flex: none;
+}
+
+/* Features */
+
+.features {
+  padding-block: clamp(3rem, 7vw, 5.5rem);
+}
+
+.feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(2rem, 6vw, 5rem);
+  align-items: center;
+}
+
+.feature + .feature {
+  margin-top: clamp(3rem, 7vw, 5.5rem);
+}
+
+.feature:nth-child(even) figure {
+  order: -1;
+}
+
+.feature h2 {
+  color: var(--ink);
+  font-size: clamp(1.75rem, 3.4vw, 2.375rem);
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+  margin: 0 0 0.75rem;
+}
+
+.feature p {
+  color: var(--muted);
+  font-size: 1.125rem;
+  max-width: 30rem;
+  margin: 0;
+}
+
+.feature figure {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  padding: clamp(1.5rem, 4vw, 2.75rem);
+  border-radius: 2rem;
+  background: var(--container);
+}
+
+.feature figure .shot {
+  max-width: 16.5rem;
+}
+
+/* Three points */
+
+.points {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+  padding-bottom: clamp(3rem, 7vw, 5.5rem);
+}
+
+.point {
+  padding: 1.5rem;
+  border: 1px solid var(--rule);
+  border-radius: 1.25rem;
+  background: var(--card);
+}
+
+.point h3 {
+  color: var(--ink);
+  font-size: 1.25rem;
+  line-height: 1.25;
+  margin: 0 0 0.5rem;
+}
+
+.point p {
+  color: var(--muted);
+  margin: 0;
+}
+
+/* Help test */
+
+.test {
+  background: var(--band);
+  color: var(--band-text);
+}
+
+.test .wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+  gap: clamp(2rem, 6vw, 5rem);
+  padding-block: clamp(3rem, 7vw, 5.5rem);
+}
+
+.test h2 {
+  color: #ffffff;
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  line-height: 1.05;
+  letter-spacing: -0.015em;
+  margin: 0 0 1rem;
+}
+
+.test a {
+  color: var(--band-link);
+}
+
+.test strong {
+  color: #ffffff;
+}
+
+.needs {
+  margin-top: 1.5rem;
+  padding: 1rem 1.25rem;
+  border-radius: 1rem;
+  background: rgb(255 255 255 / 0.07);
+}
+
+.needs + .needs {
+  margin-top: 1rem;
+}
+
+.needs strong {
+  display: block;
+}
+
+.steps {
+  list-style: none;
+  counter-reset: step;
+  margin: 0;
+  padding: 0;
+}
+
+.steps li {
+  counter-increment: step;
+  position: relative;
+  padding-left: 3.5rem;
+}
+
+.steps li + li {
+  margin-top: 1.75rem;
+}
+
+.steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 2.25rem;
+  height: 2.25rem;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--band-gold);
+  border-radius: 50%;
+  color: var(--band-gold);
+  font-weight: 700;
+}
+
+.steps strong {
+  display: block;
+  font-size: 1.125rem;
+  margin-bottom: 0.15rem;
+}
+
+.landing footer {
+  margin-top: 0;
+  padding-block: 1.5rem 3rem;
+  border-top: 0;
+}
+
+.landing footer p {
+  margin: 0;
+}
+
+.landing footer p + p {
+  margin-top: 0.5rem;
+}
+
+@media (max-width: 900px) {
+  .points {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 720px) {
+  .hero .wrap,
+  .feature,
+  .test .wrap {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero .shot {
+    width: min(70vw, 17rem);
+    justify-self: center;
+  }
+
+  .feature:nth-child(even) figure {
+    order: 0;
+  }
+}
