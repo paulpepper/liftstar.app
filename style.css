@@ -96,6 +96,36 @@ li + li {
   border-radius: 22%;
 }
 
+/* The link to the page in the other language (m31-64), at the top right:
+   the plain pages run no script, so nothing picks a language for them. */
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.top .back {
+  margin-bottom: 0;
+}
+
+.lang {
+  margin-left: auto;
+  padding: 0.25rem 0.875rem;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.note {
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+
 footer {
   margin-top: 3rem;
   padding-top: 1rem;
@@ -170,6 +200,20 @@ footer {
   gap: clamp(2rem, 6vw, 5rem);
   align-items: center;
   padding-block: clamp(2.5rem, 6vw, 4.5rem);
+}
+
+.hero .wrap.top {
+  display: flex;
+  margin-bottom: 0;
+  padding-block: 1rem 0;
+}
+
+.hero .lang {
+  color: var(--ink);
+}
+
+.hero .wrap.top + .wrap {
+  padding-top: clamp(1rem, 3vw, 2.5rem);
 }
 
 .hero .icon {
