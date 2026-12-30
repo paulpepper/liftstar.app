@@ -206,10 +206,27 @@ footer {
   display: flex;
   margin-bottom: 0;
   padding-block: 1rem 0;
+  gap: 0.25rem;
 }
 
 .hero .lang {
   color: var(--ink);
+}
+
+/* Help beside the language, as a plain link: joining the test is what the
+   top of the page is for (m31-78). */
+
+.hero .help {
+  margin-left: auto;
+  padding: 0.25rem 0.875rem;
+  color: var(--ink);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.hero .help + .lang {
+  margin-left: 0;
 }
 
 .hero .wrap.top + .wrap {
@@ -269,8 +286,15 @@ footer {
   box-shadow: 0 2px 8px var(--shadow);
 }
 
+.aside {
+  color: var(--ink);
+  font-weight: 600;
+  text-underline-offset: 0.2em;
+}
+
 .status {
   display: inline-flex;
+  flex-basis: 100%;
   align-items: center;
   gap: 0.5rem;
   font-weight: 600;
