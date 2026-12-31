@@ -465,6 +465,11 @@ footer {
   font-weight: 700;
 }
 
+.after-steps {
+  margin: 1.75rem 0 0;
+  padding-left: 3.5rem;
+}
+
 .steps strong {
   display: block;
   font-size: 1.125rem;
